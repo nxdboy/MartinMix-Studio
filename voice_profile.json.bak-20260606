@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "artist": "Martin Lopez",
+  "last_updated": "2026-06-06T06:39:57.817273",
+  "sessions_analyzed": 21,
+  "voice": {
+    "typical_resonances_hz": [
+      290,
+      436,
+      652,
+      866,
+      1028,
+      1308,
+      1464
+    ],
+    "avg_pitch_note": "F4",
+    "pitch_stability": "variable \u2014 pitch correction recommended",
+    "dynamic_tendency": "unknown",
+    "tone_character": "Fan effect on this session was a whole-stack problem \u2014 multiple vocal stems with unmatched resonance peaks beating against each other. Always treat the full vocal stack when flutter persists after treating the lead alone. Adlib stems in particular were running dangerously hot and need to be pulled back significantly relative to lead vocal.",
+    "problem_areas": [
+      "resonance in upper-mids",
+      "sibilance",
+      "slight harshness above 2kHz"
+    ]
+  },
+  "processing_preferences": {
+    "vocal_magic_intensity": 0.75,
+    "pitch_correction_strength": 0.7,
+    "preferred_presence_freq_hz": 3500,
+    "preferred_reverb_character": "room with tight pre-delay",
+    "preferred_reverb_predelay_ms": 20,
+    "preferred_saturation": "tape",
+    "de_essing_aggressiveness": "heavy",
+    "parallel_compression_blend": 0.35
+  },
+  "history": {
+    "what_worked": [
+      "tape saturation adds warmth without adding harshness",
+      "vocal magic at full intensity removes problem resonances cleanly; tight pre-delay reverb (20ms) keeps vocals dry and present; heavy de-essing above 7kHz prevents harshness on S sounds; tape saturation adds warmth without adding harshness",
+      "Vocal magic at full intensity removes the 215-248Hz mud and 436-657Hz boxiness cleanly. Tight pre-delay reverb (20ms) keeps vocals dry and present. Tape saturation adds warmth. No de-essing needed on leads.",
+      "Vocal Magic 0.9 + highpass 90Hz + body cut -3dB at 215-248Hz zone + gentle presence boost at 3kHz + tape saturation 0.35 + 20ms pre-delay reverb. This combination consistently addresses the mud/boxiness stack without over-processing Martin's naturally stable pitch.",
+      "Tube saturation at 0.5 adds even-harmonic richness for buttery warmth without harshness. Air exciter at 0.45 adds silk. Parallel compression at 0.55 keeps vocal forward and effortless. Pitch correction at 0.45 tightens performance without sounding robotic given Martin's already strong stability. Full vocal magic (1.0) required to clean resonance stack before warmth layers can shine through.",
+      "Vocal magic at 0.82 for leads, 0.70 for BGs. Tube saturation at low drive (0.18-0.28). Tight reverb pre-delay at 20-25ms. Highpass at 90Hz leads, 130Hz BGs. Confirmed no sibilance treatment needed on leads.",
+      "vocal_magic at 0.87 consistently effective across all lead stems. Tape saturation at 0.22 drive adds warmth without harshness. 20ms pre-delay reverb keeps leads dry and present. High-pass at 110Hz clears sub rumble on all lead vocals without thinning the tone. Gate at -48dB effective for low-voiced% stems (Stems 2, 9). Background vocal high-pass at 130Hz essential \u2014 low-end boom at 118Hz confirmed on Stem 10.",
+      "Instrumental bounce confirmed the same resonance ladder present in Martin's vocal stems \u2014 mud at 296Hz, boxiness at 441/657Hz, honky at 877/1319Hz. The 108Hz boom is a new data point specific to the full instrumental mix \u2014 likely kick or bass fundamental accumulation. Aggressive mud cuts and highpass at 60Hz address the low-end congestion without losing punch.",
+      "Goodbye Horses session confirmed consistent mud at 194Hz and boxiness stacking at 393\u2013657Hz across all vocal stems. Dynamic notching at these exact frequencies cleans the voice without killing warmth. Tape saturation at 0.35\u20130.40 drive adds analog glue without exciting 3\u20138kHz harshness zone. 20ms pre-delay on dual-layer reverb keeps vocal dry and present in the mix. Doubles and ad-libs treated at -0.35 to -0.45 stereo width to surround the centered lead. Instrumental stem needs aggressive low-mid carving (86Hz, 167Hz, 264Hz) to open vocal pocket.",
+      "Goodbye Horses confirmed the 194Hz mud and 393\u2013651Hz boxiness stack as Joshua's most consistent vocal problems across all stems. Dynamic notching at these exact frequencies is the move \u2014 static cuts removed too much warmth. Instrumental carving at 86Hz, 167Hz, and 264Hz opened a clean vocal pocket. Pulling instrumental to -18 LUFS with vocals at -16 LUFS created natural hierarchy without aggressive fader riding. Stem 1 whisper vocal works best as a texture layer at -20 LUFS with light processing.",
+      "Goodbye Horses lead vocal \u2014 dynamic notching at 194Hz (+16.6dB), 393Hz (+11.7dB), 522Hz (+9.9dB), 651Hz (+7.8dB) confirmed as the correct surgical approach. These four frequencies are the core of Joshua's boxy room sound and appear consistently across every session. Tape saturation at 0.38-0.40 adds warmth through body frequencies without exciting harshness above 3kHz. 20ms pre-delay keeps vocal present and dry. Air exciter at 0.25-0.28 adds expensive shimmer in the 10kHz+ range where Joshua has natural rolloff.",
+      "Deleting drifted harmony stem and regenerating clean \u2014 timing drift on background vocals was compounding low-mid burial of lead vocal in the 200\u2013600Hz collision zone",
+      "3-stage compression with parallel blend at 0.35, tape saturation at 0.38, 20ms pre-delay on leads, air exciter at 0.65, dynamic notching at 215Hz/328Hz/436Hz/651Hz/1303Hz",
+      "Minimal reverb on lead vocal \u2014 reverb_wet 0.08 max, room_size 0.18. No delay on lead vocal \u2014 even 125ms delay_wet causes perceived lag against the groove. Vocal presence at +4.5dB at 3200Hz restores clarity lost from resonance stack at 436Hz and 657Hz.",
+      "vocal_magic at 0.92 confirmed as primary tool for the 436Hz + 651Hz boxiness stack. Air exciter at 0.65 and stereo width 0.55 address the CLAP-flagged mono/dull diagnosis. Highpass extended to 130Hz on this stem due to confirmed low-end energy in the low band.",
+      "Reverb wet pushed to 0.32, room size to 0.52 for a more lush, spacious sound while 20ms pre-delay keeps vocal presence intact. Parallel compression at 0.45 and tape saturation at 0.42 delivering the smoothed, polished texture. Slower attack at 14ms letting transients breathe naturally.",
+      "vocal_magic at 0.82 applied for smoothing pass \u2014 addresses boxiness at 651Hz (+12.2dB), 436Hz (+7.0dB), honky resonances at 1028Hz and 1303Hz. 20ms pre-delay reverb maintained. Tape saturation at 0.37. Air exciter added to compensate for CLAP-flagged dullness. Stereo widening at 0.55 to address mono/narrow flag.",
+      "Reduced reverb_wet to 0.18 and set pre-delay to 35ms to eliminate washy 'fan' artifact. Slap delay at 0.125s (eighth note) at 0.14 wet adds professional size without diffusion. Parallel compression blend raised to 0.40 to anchor the dry vocal underneath effects. Stereo width pulled back to 0.40 to keep lead vocal centered and focused. Pitch correction tightened to 0.68 to reduce flutter caused by 0.53 stability score interacting with reverb tail.",
+      "Aggressive compression at 4.5:1 ratio, -28dB threshold, 4ms attack to catch harshness transients early. Vocal magic raised to 0.88 for deeper dynamic notching of 1314Hz and 1464Hz honky resonances. Reverb wet pulled to 0.12 and room size to 0.28 to collapse the fan flutter caused by reverb tail ringing on upper-mid resonances. 35ms pre-delay maintained as confirmed sweet spot.",
+      "Fan flutter was being caused by the full vocal stack, not just the lead. Stem 9 (second lead vocal) had catastrophic 651Hz boxiness at +21.2dB beating against Stem 4. Stem 8 (adlib) was clipping at -3.6 LUFS and feeding distortion artifacts into the mix. Background vocals at 845Hz (+10dB honky) were ringing through the whole mix. Treating all vocal stems simultaneously with vocal_magic 0.85-0.90 and pulling adlib LUFS down to -24.0 collapsed the flutter."
+    ],
+    "what_to_avoid": [],
+    "songs": []
+  },
+  "nova_notes": "SESSION UPDATE \u2014 Unknown project, three lead vocal stems analyzed, no applied processing params logged (follow-up required). Stem 1 (D4, stability 0.65, LUFS -12.8, voiced 32%): low-end boom at 118Hz (+10.5dB), boxiness at 700Hz (+9.6dB) and 398Hz (+5.8dB), mild mud at 248Hz (+1.9dB). Low voiced_pct of 32% suggests this may be a sparse or whispery performance \u2014 gate threshold around -48dB recommended. Stem 2 (G3, stability 0.88, LUFS -11.1, voiced 8%): mud at 215Hz (+7.9dB) and 436Hz (+6.6dB), mild boxiness at 592Hz (+0.9dB). Stability at 0.88 is among the highest on record for Martin \u2014 pitch correction can be kept light at 0.45\u20130.55. Voiced_pct of 8% is critically low and likely indicates a texture, breath, or pad-style stem rather than a conventional lead \u2014 treat accordingly with minimal pitch correction and light processing. Stem 3 (G#3, stability 0.72, LUFS -14.8, voiced 62%): most problematic stem this session \u2014 mud at 248Hz (+18.9dB) is the second-worst mud reading in Martin's history (behind the +29.4dB recorded in the previous unknown session flag). Boxiness at 441Hz (+12.8dB) and 657Hz (+8.9dB) align exactly with the recurring 393\u2013657Hz boxiness ladder confirmed across Goodbye Horses and prior sessions. Low-end boom at 124Hz (+7.0dB). This stem is the primary processing target. CROSS-SESSION PATTERN CONFIRMED: 248Hz mud and the 393\u2013441Hz / 651\u2013657Hz boxiness stack now appear consistently across at least four separate sessions (Goodbye Horses, previous unknown flag, and this session). Dynamic notching at 248Hz, 441Hz, and 657Hz should be treated as standing default targets for all Martin Lopez stems until further notice. 118\u2013124Hz low-end boom is also recurring \u2014 highpass at 95\u2013100Hz remains mandatory on all lead stems, consider extending to 130Hz on stems with heavy sub/low band energy. Upper-mid and air bands are significantly depressed across all three stems \u2014 air exciter at 0.25\u20130.30 in the 10kHz+ range and a gentle presence boost at 3\u20133.5kHz are recommended to restore shimmer and intelligibility. Tape saturation at 0.35\u20130.40 and 20ms pre-delay reverb remain standing recommendations. No processing was confirmed applied this session \u2014 critical follow-up needed.",
+  "learned_targets": {
+    "target_dynamic_range_db": 55.7,
+    "target_crest_factor_db": 16.6,
+    "compression_intensity": "light",
+    "target_reverb_predelay_ms": 35.0,
+    "reverb_character": "unknown",
+    "reverb_level": "dry",
+    "target_stereo_width": 0.491,
+    "target_correlation": 0.019,
+    "source_song": "A_Little_Respect_CW_MixMstr_R1.wav",
+    "has_raw_comparison": false
+  },
+  "pro_vocal_analysis": {
+    "eq_summary": "",
+    "compression_summary": "Pro vocal dynamic range: 55.7dB, crest factor: 16.6dB (light compression)",
+    "reverb_summary": "pre-delay \u2248 35.0ms; level: dry (-28.600000381469727dB tail)",
+    "stereo_summary": "Very wide stereo spread",
+    "saturation_summary": "",
+    "air_presence_summary": "Absolute spectral balance (no raw comparison available)",
+    "deessing_summary": ""
+  }
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "label": "REFERENCE vocal (demucs)",
+    "path": "rebuilt/ref_sep/htdemucs/reference_carinito/vocals.wav",
+    "sr": 44100,
+    "n_candidates": 110,
+    "n_valid": 5,
+    "confidence": "LOW",
+    "best_single_tail": {
+      "clean_span_db": 54.3,
+      "at_s": 42.2,
+      "centroid_ms": 5.7,
+      "rt60_edt_ms": 108.0,
+      "echo_bump": null
+    },
+    "checkpoints_db": {
+      "20": -7.6,
+      "40": -8.8,
+      "60": -10.1,
+      "100": -10.8,
+      "150": -12.2,
+      "200": -10.5,
+      "260": -13.6
+    },
+    "rt60_edt_ms": 1428.0,
+    "tail_centroid_ms": 102.3,
+    "late_over_near": 2.262,
+    "echo_bump": {
+      "time_ms": 52.0,
+      "level_db": -8.7
+    }
+  },
+  {
+    "label": "YOUR PRODUCED lead",
+    "path": "outputs/645b5049-8cf9-468b-812a-439998717519/rebuilt/stem_4_processed_master_produced.wav",
+    "sr": 44100,
+    "n_candidates": 60,
+    "n_valid": 8,
+    "confidence": "med",
+    "best_single_tail": {
+      "clean_span_db": 19.9,
+      "at_s": 137.3,
+      "centroid_ms": 120.4,
+      "rt60_edt_ms": 1464.0,
+      "echo_bump": {
+        "time_ms": 188.0,
+        "level_db": -5.7
+      }
+    },
+    "checkpoints_db": {
+      "20": -6.6,
+      "40": -8.8,
+      "60": -7.8,
+      "100": -10.6,
+      "150": -10.3,
+      "200": -8.7,
+      "260": -10.2
+    },
+    "rt60_edt_ms": 1536.0,
+    "tail_centroid_ms": 124.9,
+    "late_over_near": 4.487,
+    "echo_bump": {
+      "time_ms": 76.0,
+      "level_db": -6.2
+    }
+  },
+  {
+    "label": "YOUR DELIVERED lead",
+    "path": "outputs/645b5049-8cf9-468b-812a-439998717519/rebuilt/stem_4_processed.wav",
+    "sr": 44100,
+    "n_candidates": 65,
+    "n_valid": 12,
+    "confidence": "high",
+    "best_single_tail": {
+      "clean_span_db": 89.0,
+      "at_s": 58.7,
+      "centroid_ms": 42.9,
+      "rt60_edt_ms": 504.0,
+      "echo_bump": {
+        "time_ms": 58.0,
+        "level_db": -7.2
+      }
+    },
+    "checkpoints_db": {
+      "20": -8.2,
+      "40": -10.6,
+      "60": -9.7,
+      "100": -11.0,
+      "150": -14.7,
+      "200": -49.8,
+      "260": -63.1
+    },
+    "rt60_edt_ms": 756.0,
+    "tail_centroid_ms": 52.0,
+    "late_over_near": 1.251,
+    "echo_bump": {
+      "time_ms": 52.0,
+      "level_db": -8.9
+    }
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "source": "reference_carinito.wav",
+  "reference_tilt": {
+    "sub": 17.4,
+    "low": 11.0,
+    "low_mid": 6.0,
+    "mid": 0.0,
+    "presence": -8.3,
+    "brilliance": -14.9,
+    "air": -29.7
+  },
+  "lufs": -9.55,
+  "true_peak_dbtp": -0.18,
+  "crest_db": 12.53,
+  "bands": {
+    "sub": 36.575523376464844,
+    "low": 30.115888595581055,
+    "low_mid": 25.162235260009766,
+    "mid": 19.14162826538086,
+    "presence": 10.798067092895508,
+    "brilliance": 4.256155014038086,
+    "air": -10.543256759643555
+  }
+}

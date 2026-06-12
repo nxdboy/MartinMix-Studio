@@ -1,0 +1,13 @@
+flask>=3.0.0
+flask-cors>=4.0.0
+pedalboard>=0.9.0
+librosa>=0.10.0
+pyloudnorm>=0.1.1
+soundfile>=0.12.1
+numpy>=1.24.0
+scipy>=1.11.0
+anthropic>=0.30.0
+matchering>=2.0.6
+pyworld>=0.3.4
+torch>=2.0.0
+transformers>=4.30.0

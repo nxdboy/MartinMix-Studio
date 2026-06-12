@@ -1,0 +1,77 @@
+{
+  "version": "1.0",
+  "artist": "Martin Lopez",
+  "last_updated": "2026-06-08T12:55:00.790479",
+  "sessions_analyzed": 22,
+  "voice": {
+    "typical_resonances_hz": [
+      269,
+      423,
+      653,
+      841,
+      1007,
+      1314,
+      1464
+    ],
+    "avg_pitch_note": "G2",
+    "pitch_stability": "very stable",
+    "dynamic_tendency": "unknown",
+    "tone_character": "Chorus harmony stack benefits from 130Hz highpass, -4dB mud cut at 248Hz, and gentle 2.5dB air shelf. Reverb pre-delay matched to pro reference at 35ms keeps harmonies sitting behind the lead spatially.",
+    "problem_areas": [
+      "resonance in upper-mids",
+      "sibilance",
+      "slight harshness above 2kHz"
+    ]
+  },
+  "processing_preferences": {
+    "vocal_magic_intensity": 0.0,
+    "pitch_correction_strength": 0.0,
+    "preferred_presence_freq_hz": 3000,
+    "preferred_reverb_character": "tight plate, baked at MIX time (not into the stem)",
+    "preferred_reverb_predelay_ms": 12,
+    "preferred_saturation": "none",
+    "de_essing_aggressiveness": "gentle",
+    "parallel_compression_blend": 0.0
+  },
+  "history": {
+    "what_worked": [
+      "Surgical/dynamic notching at Martin's recurring resonance ladder \u2014 ~248Hz mud, ~393\u2013441Hz and ~651\u2013657Hz boxiness, ~877/1028/1303/1464Hz honky \u2014 cleans the voice without killing warmth. Static broadband cuts removed too much.",
+      "Highpass ~95\u2013100Hz is mandatory on leads (118\u2013124Hz boom recurs); ~130Hz on background / heavy-sub stems.",
+      "Level hierarchy beats fader-riding: instrumental ~-18 LUFS under vocals ~-16 LUFS; pull hot adlibs/doubles well back (they were the loudest offenders and the worst flutter source).",
+      "Lead kept CENTRED and dry. Doubles/adlibs/backgrounds provide the width and sit behind the lead \u2014 width and reverb are MIX decisions, not baked into the lead stem.",
+      "Restore depressed upper-mid/air with a gentle ~3kHz presence (~2dB) and a 10kHz air SHELF \u2014 not an exciter.",
+      "Conservative-by-default lead chain preserves the natural voice (input correlation ~0.9). Land the lead at the delivered balance (nudge 0).",
+      "Choir-style three-part harmony stack (major third, perfect fifth, octave below) using trained voice model. Background stems spread wide (stereo_width 0.85) while lead stays centred. Highpass at 130Hz on harmony stack prevents low-end buildup from multiple voice layers."
+    ],
+    "what_to_avoid": [
+      "ADT / stereo widening on the LEAD \u2014 detuned L/R copies beat against each other = 'singing through a fan'. The fan is a STACK problem (unmatched stem resonances + hot adlibs + lead width), cured by REMOVING width and matching the stack, never by adding effects.",
+      "pitch_correction > 0.20 \u2014 WORLD resynthesis regenerates phase = metallic flutter. (It was wrongly logged here as a flutter 'cure' at 0.68 \u2014 that made it worse.)",
+      "vocal_magic at high intensity (0.75\u20130.92) \u2014 roughly halves the input-waveform correlation; the voice sounds rebuilt.",
+      "air exciter on the vocal chain, or doubled on the master bus.",
+      "reverb on harmony/adlib/background stems; and treating reverb/saturation as standing 'always-on' recommendations."
+    ],
+    "songs": []
+  },
+  "nova_notes": "CROSS-SESSION SPECTRAL PATTERN (measured, durable): 248Hz mud and the 393\u2013441Hz / 651\u2013657Hz boxiness stack appear consistently across 4+ sessions (Goodbye Horses + others). Honky resonances at ~877/1028/1303\u20131314/1464Hz also recur. 118\u2013124Hz low-end boom is recurring \u2014 highpass 95\u2013100Hz remains mandatory on lead stems (extend to ~130Hz on stems with heavy sub/low energy). Upper-mid and air bands are significantly depressed across stems \u2014 restore with a gentle 3\u20133.5kHz presence boost and a 10kHz air SHELF (NOT an air exciter). Dynamic notching at 248/441/657Hz are standing surgical targets. Per-stem voiced_pct varies widely (8\u201362%); low-voiced stems are textures/pads \u2014 treat with light processing and minimal/zero pitch correction. IMPORTANT CORRECTION TO PRIOR LESSONS: earlier sessions logged vocal_magic at high intensity, air exciters, stereo widening, and pitch correction as fixes \u2014 those are the artifacts Martin hears (the 'fan' and metallic flutter), not cures. The lead must stay centred, dry, and lightly processed.",
+  "learned_targets": {
+    "target_dynamic_range_db": 55.7,
+    "target_crest_factor_db": 16.6,
+    "compression_intensity": "light",
+    "target_reverb_predelay_ms": 35.0,
+    "reverb_character": "unknown",
+    "reverb_level": "dry",
+    "target_stereo_width": 0.491,
+    "target_correlation": 0.019,
+    "source_song": "A_Little_Respect_CW_MixMstr_R1.wav",
+    "has_raw_comparison": false
+  },
+  "pro_vocal_analysis": {
+    "eq_summary": "",
+    "compression_summary": "Pro vocal dynamic range: 55.7dB, crest factor: 16.6dB (light compression)",
+    "reverb_summary": "pre-delay \u2248 35.0ms; level: dry (-28.600000381469727dB tail)",
+    "stereo_summary": "Very wide stereo spread",
+    "saturation_summary": "",
+    "air_presence_summary": "Absolute spectral balance (no raw comparison available)",
+    "deessing_summary": ""
+  }
+}

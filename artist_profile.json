@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "artist_name": "Joshua Martin",
+  "legal_name": "Martin Lopez",
+  "pronouns": "he/him",
+  "language": "bilingual \u2014 English and Spanish",
+  "genre": [
+    "Latin pop",
+    "singer-songwriter",
+    "indie",
+    "R&B"
+  ],
+  "discography": [
+    {
+      "title": "Sol y Chela",
+      "platform": [
+        "Apple Music",
+        "Spotify"
+      ]
+    },
+    {
+      "title": "High Go Down",
+      "platform": [
+        "Apple Music",
+        "Spotify"
+      ]
+    },
+    {
+      "title": "Te Conoci Bailando",
+      "platform": [
+        "Apple Music",
+        "Spotify"
+      ]
+    },
+    {
+      "title": "You Promised Me",
+      "platform": []
+    },
+    {
+      "title": "Dame Sol Y Una",
+      "platform": []
+    },
+    {
+      "title": "Quiero Tenerte Pa Mi",
+      "platform": []
+    }
+  ],
+  "collaborators": [
+    {
+      "name": "Natalie",
+      "relation": "sister",
+      "role": "vocalist/collaborator"
+    },
+    {
+      "name": "husband",
+      "relation": "partner",
+      "role": "collaborator"
+    }
+  ],
+  "current_projects": [
+    "Oaxaca Querida"
+  ],
+  "production_setup": {
+    "daw": "Logic Pro",
+    "mic": "home studio",
+    "samples": "Splice",
+    "plugins": "iZotope suite"
+  },
+  "voice_training": {
+    "status": "trained",
+    "confidence": 1.0,
+    "stems_analyzed": 25,
+    "last_trained": "2026-05-23T14:43:00.419731",
+    "model_path": "/Volumes/Elements/UMBRA High Go Down/martinmix-3/voice_models/joshua_martin/voice_model.json",
+    "ready": true
+  },
+  "nova_notes": "Artist name is Joshua Martin. Bilingual singer-songwriter recording at home in Logic Pro. Has released Sol y Chela, High Go Down, and Te Conoci Bailando on Apple Music and Spotify. Works with sister Natalie and husband as collaborators. Voice tends toward resonance and harshness unprocessed. Prefers radio-ready polished sound at -14 LUFS."
+}
